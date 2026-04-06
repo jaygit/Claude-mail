@@ -1,0 +1,36 @@
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: INFO
+  # Output destination: "screen", "file", or "both"
+  output: screen
+  # Directory for log files (relative to project root)
+  log_dir: logs
+  # Log file name (used when output is "file" or "both")
+  log_file: mail_downloader.log
+
+search:
+  # IMAP search criteria - examples:
+  #   "UNSEEN"                     - unread emails
+  #   "FROM someone@example.com"   - from a specific sender
+  #   "SUBJECT Newsletter"         - subject contains word
+  #   "SINCE 01-Jan-2024"          - emails since a date
+  #   "ALL"                        - all emails
+  criteria: UNSEEN
+  # Mailbox/folder to search in
+  mailbox: INBOX
+
+download:
+  # Maximum number of emails to download per run (0 = no limit)
+  max_emails: 50
+  # Directory to save downloaded emails (relative to project root)
+  save_dir: downloaded_emails
+  # Save format: "eml" (raw email file) or "txt" (plain text)
+  save_format: eml
+
+imap:
+  gmail:
+    host: imap.gmail.com
+    port: 993
+  yahoo:
+    host: imap.mail.yahoo.com
+    port: 993
